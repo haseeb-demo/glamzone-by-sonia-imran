@@ -1,0 +1,9 @@
+# /GlamZone by Sonia Imran/
+
+Canonical Origin: https://haseeb-demo.github.io/glamzone-by-sonia-imran
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/glamzone-by-sonia-imran/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/glamzone-by-sonia-imran/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/glamzone-by-sonia-imran/robots.txt): Crawler rules and permissions.
